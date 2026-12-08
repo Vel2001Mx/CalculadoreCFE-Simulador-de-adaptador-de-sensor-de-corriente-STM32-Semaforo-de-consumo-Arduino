@@ -52,6 +52,6 @@ La aplicación (`index.html`) funciona completamente en tu navegador (HTML + CSS
 | Archivo | Descripción |
 | :--- | :--- |
 | `index.html` | Aplicación principal (calculadora, enchufe inteligente simulado, recibo, consejos y Web Serial). |
-| `semaforo.ino` | Código para Arduino Uno/Nano que recibe el nivel (0–100) y controla los LED y el buzzer. |
-| `simulador-semaforo-consumo.html` | Simulador web del semáforo sin necesidad de hardware físico. |
-| `probador-semaforo.html` | Herramienta local para probar y calibrar un Arduino real conectado por USB. |
+| `carpeta arduino` | Código para Arduino Uno/Nano que recibe el nivel (0–100) y controla los LED y el buzzer. |
+| `index solo arduino.html` | Simulador web del semáforo sin necesidad de hardware físico. |
+| `rastreador-electricidad-uady.html` | Herramienta local para probar y calibrar un Arduino real conectado por USB. |
